@@ -1,0 +1,5 @@
+
+{
+  "name": "Gemini To-Do List",
+  "description": "A modern and visually appealing To-Do List application built with React and Tailwind CSS, allowing users to add, complete, and delete tasks with data persistence in local storage."
+}
